@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timer</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <main class="container" role="main">
+        <h1>Countdown Timer</h1>
+
+        <form id="timeform" class="time-form" aria-label="set Countdowntime">
+            <label for="minutes">Minutes</label>
+            <input id="minutes" type="number" inputmode="numeric" min="0" value="0"/>
+            <label for="seconds">Seconds</label>
+            <input id="seconds" type="number" inputmode="numeric" min="0" max="59" value="30" />
+            <div class="control-row">
+                <button id="startbtn" type="button">Start</button>
+                <button id="Pausebtn" type="button">Pause</button>
+                <button id="Resetbtn" type="button">Reset</button>
+            </div>
+        </form>
+        <section class="display" aria-live="polite" aria-atomic="true">
+            <div id="timedisplay" class="time">00:30</div>
+            <div id="status" class="status" aria-hidden="true"></div>
+        </section>
+    </main>
+    <script src="./script.js"></script> 
+</body>
+</html>
